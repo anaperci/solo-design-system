@@ -1,0 +1,217 @@
+/* ============================================================
+   SOLO — Design Tokens (source of truth)
+   ------------------------------------------------------------
+   Camada 1: primitivas  (--solo-*)   → escala de cor crua, nunca usar direto na UI
+   Camada 2: semânticos  (--background, --primary, ...) → use SEMPRE estes
+   Tema padrão: claro (creme). Tema escuro: [data-theme="dark"] (navy hero).
+   ============================================================ */
+
+:root {
+  /* ---------- PRIMITIVAS: Ink (navy assinatura) ---------- */
+  --solo-ink-50:  #eff2f6;
+  --solo-ink-100: #d9e0ea;
+  --solo-ink-200: #b3c0d2;
+  --solo-ink-300: #8497b5;
+  --solo-ink-400: #5b789e;
+  --solo-ink-500: #3d5c86;
+  --solo-ink-600: #2a476f;
+  --solo-ink-700: #1b3358;
+  --solo-ink-800: #102341;
+  --solo-ink-900: #0a192f;  /* ★ cor base da marca */
+  --solo-ink-950: #060f1e;
+
+  /* ---------- PRIMITIVAS: Mint (verde acento elétrico) ---------- */
+  --solo-mint-50:  #e9fdf5;
+  --solo-mint-100: #cefae9;
+  --solo-mint-200: #a3f5d6;
+  --solo-mint-300: #6fefc0;
+  --solo-mint-400: #3de8ac;
+  --solo-mint-500: #00df95;  /* ★ acento base da marca */
+  --solo-mint-600: #00bf7e;
+  --solo-mint-700: #009864;
+  --solo-mint-800: #00714a;
+  --solo-mint-900: #004f33;
+  --solo-mint-950: #00301f;
+
+  /* ---------- PRIMITIVAS: Cream / Sand (claro quente) ---------- */
+  --solo-cream-50:  #fefefb;
+  --solo-cream-100: #fbfbed;  /* ★ creme base da marca */
+  --solo-cream-200: #f5f5df;
+  --solo-cream-300: #ececc9;
+  --solo-cream-400: #dcdcae;
+
+  /* ---------- PRIMITIVAS: Neutros (cinza frio p/ UI) ---------- */
+  --solo-gray-50:  #f7f8fa;
+  --solo-gray-100: #eef0f4;
+  --solo-gray-200: #dfe3ea;
+  --solo-gray-300: #c5ccd8;
+  --solo-gray-400: #9aa4b6;
+  --solo-gray-500: #6b7689;
+  --solo-gray-600: #4d5666;
+  --solo-gray-700: #363d4a;
+  --solo-gray-800: #232934;
+  --solo-gray-900: #141821;
+
+  --solo-white: #ffffff;
+  --solo-black: #000000;
+
+  /* ---------- PRIMITIVAS: Semáforo (estados) ---------- */
+  --solo-success: #00bf7e;   /* alinhado ao mint */
+  --solo-warning: #f5a524;
+  --solo-danger:  #e5484d;
+  --solo-info:    #4d8df6;
+
+  /* ============================================================
+     TEMA CLARO (padrão) — superfícies creme/branco, texto navy
+     ============================================================ */
+  --background:        var(--solo-cream-100);
+  --foreground:        var(--solo-ink-900);
+
+  --card:              var(--solo-white);
+  --card-foreground:   var(--solo-ink-900);
+
+  --popover:           var(--solo-white);
+  --popover-foreground:var(--solo-ink-900);
+
+  --primary:           var(--solo-ink-900);   /* botão sólido principal = navy */
+  --primary-foreground:var(--solo-cream-100);
+
+  --accent:            var(--solo-mint-500);  /* destaque/CTA energia = mint */
+  --accent-foreground: var(--solo-ink-900);
+
+  --secondary:         var(--solo-ink-50);
+  --secondary-foreground: var(--solo-ink-900);
+
+  --muted:             var(--solo-gray-100);
+  --muted-foreground:  var(--solo-gray-500);
+
+  --border:            var(--solo-gray-200);
+  --input:             var(--solo-gray-300);
+  --ring:              var(--solo-mint-500);
+
+  --success:           var(--solo-success);
+  --success-foreground:var(--solo-white);
+  --warning:           var(--solo-warning);
+  --warning-foreground:var(--solo-ink-900);
+  --danger:            var(--solo-danger);
+  --danger-foreground: var(--solo-white);
+  --info:              var(--solo-info);
+  --info-foreground:   var(--solo-white);
+
+  /* ---------- Tipografia ---------- */
+  --font-display: "Stack Sans Headline", "Google Sans Flex", system-ui, sans-serif;
+  --font-body:    "Google Sans Flex", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono:    ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
+
+  /* escala de tamanho (1.250 — major third) */
+  --text-xs:   0.75rem;   /* 12 */
+  --text-sm:   0.875rem;  /* 14 */
+  --text-base: 1rem;      /* 16 */
+  --text-lg:   1.125rem;  /* 18 */
+  --text-xl:   1.25rem;   /* 20 */
+  --text-2xl:  1.5rem;    /* 24 */
+  --text-3xl:  1.875rem;  /* 30 */
+  --text-4xl:  2.5rem;    /* 40 */
+  --text-5xl:  3.25rem;   /* 52 */
+  --text-6xl:  4.5rem;    /* 72 */
+
+  --leading-tight:   1.1;
+  --leading-snug:    1.25;
+  --leading-normal:  1.5;
+  --leading-relaxed: 1.7;
+
+  --tracking-tight:  -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide:   0.04em;
+
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+
+  /* ---------- Espaçamento (base 4px) ---------- */
+  --space-0:  0;
+  --space-1:  0.25rem;  /* 4  */
+  --space-2:  0.5rem;   /* 8  */
+  --space-3:  0.75rem;  /* 12 */
+  --space-4:  1rem;     /* 16 */
+  --space-5:  1.25rem;  /* 20 */
+  --space-6:  1.5rem;   /* 24 */
+  --space-8:  2rem;     /* 32 */
+  --space-10: 2.5rem;   /* 40 */
+  --space-12: 3rem;     /* 48 */
+  --space-16: 4rem;     /* 64 */
+  --space-20: 5rem;     /* 80 */
+  --space-24: 6rem;     /* 96 */
+  --space-32: 8rem;     /* 128 */
+
+  /* ---------- Raio (marca arredondada) ---------- */
+  --radius-xs:   0.375rem; /* 6  */
+  --radius-sm:   0.625rem; /* 10 */
+  --radius-md:   0.875rem; /* 14 — padrão */
+  --radius-lg:   1.25rem;  /* 20 */
+  --radius-xl:   1.75rem;  /* 28 */
+  --radius-2xl:  2.25rem;  /* 36 */
+  --radius-full: 9999px;
+
+  /* ---------- Sombras ---------- */
+  --shadow-xs:  0 1px 2px rgba(10, 25, 47, 0.06);
+  --shadow-sm:  0 2px 6px rgba(10, 25, 47, 0.08);
+  --shadow-md:  0 6px 18px rgba(10, 25, 47, 0.10);
+  --shadow-lg:  0 16px 40px rgba(10, 25, 47, 0.14);
+  --shadow-xl:  0 28px 64px rgba(10, 25, 47, 0.18);
+  --shadow-glow: 0 8px 32px rgba(0, 223, 149, 0.35);  /* halo mint p/ CTA */
+
+  /* ---------- Movimento ---------- */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out:      cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring:   cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast:   120ms;
+  --duration-normal: 220ms;
+  --duration-slow:   400ms;
+
+  /* ---------- Layout ---------- */
+  --container-sm: 640px;
+  --container-md: 768px;
+  --container-lg: 1024px;
+  --container-xl: 1200px;
+  --container-2xl: 1440px;
+}
+
+/* ============================================================
+   TEMA ESCURO — superfícies navy (o "hero look" da marca)
+   Aplique data-theme="dark" no <html> ou num container.
+   ============================================================ */
+[data-theme="dark"] {
+  --background:        var(--solo-ink-900);
+  --foreground:        var(--solo-cream-100);
+
+  --card:              var(--solo-ink-800);
+  --card-foreground:   var(--solo-cream-100);
+
+  --popover:           var(--solo-ink-800);
+  --popover-foreground:var(--solo-cream-100);
+
+  --primary:           var(--solo-mint-500);  /* no escuro, o CTA sólido vira mint */
+  --primary-foreground:var(--solo-ink-900);
+
+  --accent:            var(--solo-mint-500);
+  --accent-foreground: var(--solo-ink-900);
+
+  --secondary:         var(--solo-ink-700);
+  --secondary-foreground: var(--solo-cream-100);
+
+  --muted:             var(--solo-ink-800);
+  --muted-foreground:  var(--solo-ink-300);
+
+  --border:            var(--solo-ink-700);
+  --input:             var(--solo-ink-600);
+  --ring:              var(--solo-mint-500);
+
+  --shadow-xs:  0 1px 2px rgba(0, 0, 0, 0.30);
+  --shadow-sm:  0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-md:  0 6px 18px rgba(0, 0, 0, 0.45);
+  --shadow-lg:  0 16px 40px rgba(0, 0, 0, 0.55);
+  --shadow-xl:  0 28px 64px rgba(0, 0, 0, 0.65);
+  --shadow-glow: 0 8px 32px rgba(0, 223, 149, 0.45);
+}
